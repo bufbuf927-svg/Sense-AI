@@ -1,0 +1,8 @@
+0 Ringworm
+1 Impetigo
+2 Healthy skin
+3 Cataract
+4 Healthy eyes
+5 Onychomycosis
+6 Skin cancer
+7 Oral ulcers
